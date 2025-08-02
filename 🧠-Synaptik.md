@@ -109,12 +109,3 @@ Connect Synaptik with Claude Desktop or other AI assistants using MCP (Model Con
 - **[Contributing Guidelines](CONTRIBUTING.md)** - How to contribute
 - **[Development Setup](DEVELOPMENT.md)** - Local development environment
 
----
-
-<div align="center">
-
-**Built with ❤️ by the Synaptik team**
-
-[🚀 Quick Start](#-quick-start) • [📖 Documentation](docs/WIKI.md) • [🤝 Contributing](CONTRIBUTING.md) • [📝 Issues](https://github.com/Dukeroyahl/Synaptik/issues)
-
-</div>
