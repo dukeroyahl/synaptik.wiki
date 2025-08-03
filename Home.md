@@ -123,19 +123,24 @@ See the complete [Developer Guide](Developer-Guide) for detailed development ins
 
 ## 📱 Project Status
 
-**Current Version**: 1.0.6  
+**Current Version**: 1.0.0  
 **Status**: Active Development  
 **License**: MIT  
 
-### Recent Updates (v1.0.6)
+### Recent Updates (Unreleased)
 - ✅ **MCP Server badge** - Added stdio badge for Model Context Protocol integration  
 - ✅ **User-friendly README** - Simplified language for non-technical users
-- ✅ **Package restructuring** - Clean Docker image naming (`frontend:latest`, `backend:latest`)
-- ✅ **DockerHub publishing** - Added DockerHub alongside GitHub Container Registry
-- ✅ **macOS Apple Silicon priority** - Primary platform support with native builds
 - ✅ **Directory cleanup** - `dist/` → `docker/` for clarity and safety
 - ✅ **Docker infrastructure restoration** - Recovered accidentally deleted Docker files
 - ✅ **Organization update** - `Dukeroyahl` → `dukeroyahl` across all references
+- ✅ **CI/CD improvements** - Fixed build issues and cleaned up workflows
+- ✅ **Documentation updates** - Updated Wiki and README for better accessibility
+
+### Latest Release (v1.0.0 - 2025-08-03)
+- 🍎 **macOS Apple Silicon** native MCP binaries (Primary Platform)
+- 🐧 **Linux AMD64** native MCP binaries  
+- 🐳 **Docker images** with separate frontend/backend packages
+- 🤖 **Claude Desktop integration** via Model Context Protocol
 
 See [Changelog](Changelog) for detailed release notes.
 
