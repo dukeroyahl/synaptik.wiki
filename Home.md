@@ -2,13 +2,16 @@
 
 # 🧠 Synaptik Wiki
 
+[![Latest Release](https://img.shields.io/github/v/release/dukeroyahl/synaptik?logo=github&logoColor=white)](https://github.com/dukeroyahl/synaptik/releases/latest)
+[![CI](https://github.com/dukeroyahl/synaptik/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/dukeroyahl/synaptik/actions/workflows/ci.yml)
+[![CD](https://github.com/dukeroyahl/synaptik/actions/workflows/cd.yml/badge.svg?branch=main)](https://github.com/dukeroyahl/synaptik/actions/workflows/cd.yml)
 [![Java](https://img.shields.io/badge/Java-21+-orange.svg)](https://openjdk.java.net/)
 [![Quarkus](https://img.shields.io/badge/Quarkus-3.6+-blue.svg)](https://quarkus.io/)
 [![React](https://img.shields.io/badge/React-18+-61DAFB.svg)](https://reactjs.org/)
-[![Docker](https://img.shields.io/docker/pulls/roudranil/synaptik?logo=docker&color=2496ED)](https://hub.docker.com/r/roudranil/synaptik)
+[![MCP Server](https://img.shields.io/badge/MCP%20Server-stdio-orange?logo=openai&logoColor=white)](https://github.com/dukeroyahl/synaptik/releases/latest)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
-*Where Ideas Connect - Complete Documentation Hub*
+*Your smart task management companion - Complete Documentation Hub*
 
 </div>
 
@@ -16,14 +19,22 @@
 
 ## 🎯 What is Synaptik?
 
-**Synaptik** is where ideas connect—a next-generation task management application that combines TaskWarrior's powerful DNA with modern web technologies and AI integration. Built for productivity enthusiasts who need more than simple to-do lists, Synaptik offers natural language task capture, intelligent analytics, and seamless integration with AI assistants like Claude.
+**Synaptik is your smart task management companion.** Think of it as a super-powered to-do app that actually understands what you're trying to accomplish.
 
-**Key Features:**
+**Why Synaptik is Different:**
+- 🧠 **Talk naturally**: Just type "Meet with Sarah tomorrow at 3pm about the project" and it understands
+- 🤖 **Works with Claude**: Ask Claude to manage your tasks - it connects directly to Synaptik
+- 📊 **Shows insights**: See patterns in your productivity and get suggestions
+- ⚡ **Blazing fast**: Modern technology that won't slow you down
+- 🌐 **Works anywhere**: Access from any device with a web browser
+
+**Technical Features:**
 - 🧠 **TaskWarrior DNA**: Natural language task capture and powerful task management  
 - ⚡ **Modern Stack**: Java 21 + Quarkus + React 18 for blazing-fast performance
 - 🤖 **AI-First**: Native Claude integration via Model Context Protocol (MCP)
 - 📊 **Smart Analytics**: Productivity insights and intelligent dashboards
 - 🐳 **Container-Ready**: Multi-architecture Docker images with semantic versioning
+- 🍎 **macOS Apple Silicon**: Primary platform with native builds
 
 ---
 
@@ -58,33 +69,27 @@
 
 ---
 
-## 🚀 Quick Start
+## 🚀 Get Started in 2 Minutes
 
-Get Synaptik running in under 2 minutes with Docker:
+**Step 1: Install Docker** (if you don't have it)
+- Download [Docker Desktop](https://www.docker.com/products/docker-desktop/) - it's free and easy to install
 
-### Prerequisites
-- **Docker Desktop** - [Download here](https://www.docker.com/products/docker-desktop/)
-
-### Installation Options
-
-**Option 1: One-Click Install (Recommended)**
+**Step 2: Install Synaptik**
+Copy and paste this into your terminal:
 ```bash
-curl -sSL https://raw.githubusercontent.com/Dukeroyahl/synaptik/main/install.sh | bash
+curl -sSL https://raw.githubusercontent.com/dukeroyahl/synaptik/main/install.sh | bash
 ```
 
-**Option 2: Docker Compose (Production-Ready)**
-```bash
-# Create dedicated folder, download configuration files and start
-mkdir synaptik && cd synaptik && \
-curl -sSL https://raw.githubusercontent.com/Dukeroyahl/synaptik/main/dist/docker-compose.yml -o docker-compose.yml && \
-curl -sSL https://raw.githubusercontent.com/Dukeroyahl/synaptik/main/.env.example -o .env && \
-docker-compose up -d
-```
+**Step 3: Start using Synaptik!**
+- Open your browser and go to: **http://localhost:4000**
+- Start adding tasks and see the magic happen ✨
+
+> **That's it!** Synaptik is now running on your computer. The installer sets everything up automatically.
 
 ### 🌐 Access Your Application
-- **Web App**: http://localhost:3000
-- **API**: http://localhost:8080  
-- **API Documentation**: http://localhost:8080/q/swagger-ui
+- **Frontend**: http://localhost:4000
+- **API**: http://localhost:9001  
+- **API Documentation**: http://localhost:9001/q/swagger-ui
 
 ---
 
@@ -104,12 +109,12 @@ For developers wanting to contribute or modify Synaptik:
 
 ```bash
 # Clone and setup
-git clone https://github.com/Dukeroyahl/synaptik.git
+git clone https://github.com/dukeroyahl/synaptik.git
 cd synaptik
-./scripts/synaptik.sh setup
+npm run install:all
 
 # Start development environment  
-./scripts/synaptik.sh dev
+npm run dev
 ```
 
 See the complete [Developer Guide](Developer-Guide) for detailed development instructions.
@@ -118,16 +123,19 @@ See the complete [Developer Guide](Developer-Guide) for detailed development ins
 
 ## 📱 Project Status
 
-**Current Version**: 1.0.0  
+**Current Version**: 1.0.6  
 **Status**: Active Development  
 **License**: MIT  
 
-### Recent Updates
-- ✅ Complete Java/Quarkus backend migration
-- ✅ Enterprise-grade architecture
-- ✅ Docker containerization with semantic versioning
-- ✅ MCP server for AI integration
-- ✅ Comprehensive documentation
+### Recent Updates (v1.0.6)
+- ✅ **MCP Server badge** - Added stdio badge for Model Context Protocol integration  
+- ✅ **User-friendly README** - Simplified language for non-technical users
+- ✅ **Package restructuring** - Clean Docker image naming (`frontend:latest`, `backend:latest`)
+- ✅ **DockerHub publishing** - Added DockerHub alongside GitHub Container Registry
+- ✅ **macOS Apple Silicon priority** - Primary platform support with native builds
+- ✅ **Directory cleanup** - `dist/` → `docker/` for clarity and safety
+- ✅ **Docker infrastructure restoration** - Recovered accidentally deleted Docker files
+- ✅ **Organization update** - `Dukeroyahl` → `dukeroyahl` across all references
 
 See [Changelog](Changelog) for detailed release notes.
 
@@ -135,8 +143,8 @@ See [Changelog](Changelog) for detailed release notes.
 
 ## 🤝 Community & Support
 
-- **Issues**: [GitHub Issues](https://github.com/Dukeroyahl/Synaptik/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/Dukeroyahl/Synaptik/discussions)  
+- **Issues**: [GitHub Issues](https://github.com/dukeroyahl/synaptik/issues)
+- **Discussions**: [GitHub Discussions](https://github.com/dukeroyahl/synaptik/discussions)  
 - **Contributing**: See [Contributing Guide](Contributing)
-- **License**: [MIT License](https://github.com/Dukeroyahl/Synaptik/blob/main/LICENSE)
+- **License**: [MIT License](https://github.com/dukeroyahl/synaptik/blob/main/LICENSE)
 
